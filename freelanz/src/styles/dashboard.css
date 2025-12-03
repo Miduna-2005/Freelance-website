@@ -1,0 +1,18 @@
+.card {
+    border: none;
+    border-radius: 15px;
+    transition: transform 0.2s;
+  }
+  
+  .card:hover {
+    transform: scale(1.02);
+  }
+  
+  .card-title {
+    color: #d68a33;
+    font-weight: 600;
+  }
+  
+  .card-text strong {
+    color: #333;
+  }
